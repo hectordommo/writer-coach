@@ -1,17 +1,16 @@
+# Lo que quedó en WritingTeacher
 
-# Lo que quedó en WritingTeacher/
-
-  CLAUDE.md                    # la guía maestra: modos, las dos notas, graduación, esquema de drill
-  recursos/
-    virtudes.md                # las 5 virtudes (nota 2) — documento vivo
-    tecnicas/
-      describir-y-avanzar.md           # con rúbrica frase-por-frase
-      escenas-en-tiempo-especifico.md  # con rúbrica escena-por-escena
-    autores/README.md          # listo para cargar tus notas de autores
-  drills/<tecnica>/            # tus textos de práctica
-  piezas/                      # tus historias reales
-  reportes/generar-reporte.mjs # script Node (probado, sin dependencias)
-  .claude/skills/              # /drill, /pieza, /reporte
+-  CLAUDE.md                    # la guía maestra: modos, las dos notas, graduación, esquema de drill
+-recursos/
+    -virtudes.md                # las 5 virtudes (nota 2) — documento vivo
+- tecnicas/
+    - describir-y-avanzar.md           # con rúbrica frase-por-frase
+    - escenas-en-tiempo-especifico.md  # con rúbrica escena-por-escena
+- autores/README.md          # listo para cargar tus notas de autores
+- drills/<tecnica>/            # tus textos de práctica
+- piezas/                      # tus historias reales
+- reportes/generar-reporte.mjs # script Node (probado, sin dependencias)
+- .claude/skills/              # /drill, /pieza, /reporte
 
 ## Cómo lo usas
 
